@@ -217,3 +217,15 @@ body:not(.tv) #match .padtop button,body:not(.tv) #match .padbottom button,body:
 #match .padbody .sidequick button{background:#152838!important;color:#e7c57b!important}
 @media(max-height:520px){body:not(.tv) #match:not([hidden]){height:auto;min-height:100dvh}body:not(.tv) #match .workspace{grid-template-rows:auto auto!important}#match .logpanel[open]{max-height:100px}#match .padbody{min-height:180px}}
 </style>
+<style>
+body:not(.tv):has(#match:not([hidden])){overflow:hidden}
+body:not(.tv) #match:not([hidden]){height:100dvh!important;min-height:0!important;max-height:100dvh!important;overflow:hidden;box-sizing:border-box;padding:4px 8px max(4px,env(safe-area-inset-bottom))!important}
+body:not(.tv) #match .workspace{flex:1 1 0;min-height:0!important;grid-template-rows:minmax(0, .85fr) minmax(0,1.15fr)!important;overflow:hidden;gap:4px}
+body:not(.tv) #match .control{min-height:0!important;overflow:hidden;gap:3px!important}
+body:not(.tv) #match .padbody{flex:1 1 0;min-height:0!important}
+body:not(.tv) #match .padtop,body:not(.tv) #match .padbottom,body:not(.tv) #match .primary,body:not(.tv) #match .entrywrap,body:not(.tv) #match .turnbar{flex-shrink:0}
+body:not(.tv) #match .primary{margin:0!important;min-height:30px!important;height:clamp(30px,5dvh,44px)!important}
+body:not(.tv) #match .logpanel{min-height:0!important}
+body:not(.tv) #match .player .score,body:not(.tv) #match .player.active .score{font-size:clamp(30px,9dvh,90px)}
+@media(max-height:600px){body:not(.tv) #match .workspace{grid-template-rows:minmax(0,.65fr) minmax(0,1.35fr)!important}body:not(.tv) #match .logpanel{display:none!important}body:not(.tv) #match .padtop button,body:not(.tv) #match .padbottom button{height:25px!important}body:not(.tv) #match .entrywrap{padding:2px 8px!important}}
+</style>
